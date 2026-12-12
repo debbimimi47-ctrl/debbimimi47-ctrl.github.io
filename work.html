@@ -175,19 +175,21 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px;border
 <footer>© <span id="yr"></span> Deborah Orji. All videos made with AI.</footer>
 <a class="wa" href="https://wa.me/233540447813" aria-label="Chat on WhatsApp">WhatsApp me</a>
 
-<dialog id="dlg"><div class="player"><button class="close" id="cls">Close ✕</button><video id="pv" controls playsinline preload="none"></video></div></dialog>
+<dialog id="dlg"><div class="player"><button class="close" id="cls">Close ✕</button><video id="pv" controls playsinline></video></div></dialog>
 <script>
 const VIDEOS = [
-  {section:"Cinematic AI Videos", title:"A Night to Remember \u2014 Proposal Story", note:"A romantic cinematic proposal story: an explosion, a rescue, and a night they will never forget. Best for: story pages, romance content and cinematic brand films.", src:"videos/a-night-to-remember-proposal.mp4", poster:"videos/poster-a-night-to-remember-proposal.jpg"},
-  {section:"Product Ads", title:"Harmony Coffee \u2014 Product Ad", note:"Rich, aromatic and undeniably luxurious. A premium coffee ad: find your perfect moment. Best for: premium product launches and food and drink brands.", src:"videos/harmony-coffee-product-ad.mp4", poster:"videos/poster-harmony-coffee-product-ad.jpg"},
-  {section:"Product Ads", title:"Meta Glasses \u2014 Product Ad", note:"A product ad for Meta glasses, made to show the product clearly and hold attention. Best for: tech products and gadget brands.", src:"videos/meta-glasses-product-ad.mp4", poster:"videos/poster-meta-glasses-product-ad.jpg"},
-  {section:"Product Ads", title:"The Last Cup \u2014 Coffee Product Ad", note:"A dramatic office product ad: one steaming cup of coffee, and everybody wants it. Best for: relatable, shareable product ads that stop the scroll.", src:"videos/coffee-product-ad.mp4", poster:"videos/poster-coffee-product-ad.jpg"},
-  {section:"Animation & Storytelling", title:"Vehicles Song \u2014 Kids Animation", note:"A bright kids animation teaching vehicles: boat, car, motorcycle, bicycle, truck, train and more. Best for: kids channels, schools and family brands.", src:"videos/vehicles-kids-animation.mp4", poster:"videos/poster-vehicles-kids-animation.jpg"}
+  {section:"Documentary & Storytelling", title:"Sunday List Club \u2014 Realistic AI Story", note:"Sophie moves to London for work and turns lonely weekends into a Sunday walking club. A consistent lead character, natural voiceover, on-screen lists and captions carry the story. Best for brands and communities that want relatable, realistic story videos.", src:"videos/sunday-list-club.mp4", poster:"videos/poster-sunday-list-club.jpg"},
+  {section:"Documentary & Storytelling", title:"Who Supplies Tesla's Batteries? \u2014 AI Documentary", note:"A documentary explainer tracing the battery supply chain behind Tesla's cars, with professional narration, factory B-roll, on-screen figures, captions and motion graphics. Best for explainer and educational content that needs facts to hold attention.", src:"videos/tesla-batteries-documentary.mp4", poster:"videos/poster-tesla-batteries-documentary.jpg"},
+  {section:"Cinematic AI Videos", title:"A Night to Remember \u2014 Proposal Story", note:"A romantic cinematic proposal story: an explosion, a rescue, and a night they will never forget.", src:"videos/a-night-to-remember-proposal.mp4", poster:"videos/poster-a-night-to-remember-proposal.jpg"},
+  {section:"Product Ads", title:"Harmony Coffee \u2014 Product Ad", note:"Rich, aromatic and undeniably luxurious. A premium coffee ad: find your perfect moment.", src:"videos/harmony-coffee-product-ad.mp4", poster:"videos/poster-harmony-coffee-product-ad.jpg"},
+  {section:"Product Ads", title:"Meta Glasses \u2014 Product Ad", note:"A product ad for Meta glasses, made to show the product clearly and hold attention.", src:"videos/meta-glasses-product-ad.mp4", poster:"videos/poster-meta-glasses-product-ad.jpg"},
+  {section:"Product Ads", title:"The Last Cup \u2014 Coffee Product Ad", note:"A dramatic office product ad: one steaming cup of coffee, and everybody wants it.", src:"videos/coffee-product-ad.mp4", poster:"videos/poster-coffee-product-ad.jpg"}
 ];
 const SECTION_INFO = {
   "Product Ads":"Clean product videos made to show your product at its best.",
   "AI UGC Ads":"Short product ads that look real and are built to sell.",
   "Cinematic AI Videos":"Realistic story scenes with cinema light, emotion and movement.",
+  "Documentary & Storytelling":"Realistic AI stories and documentary explainers with narration, on-screen text and polished editing.",
   "Animation & Storytelling":"Character stories and romantic scenes people remember."
 };
 const dlg=document.getElementById('dlg'),pv=document.getElementById('pv');
